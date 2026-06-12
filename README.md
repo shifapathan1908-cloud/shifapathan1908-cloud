@@ -1,21 +1,16 @@
-````md
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:4B0082,50:6A0DAD,100:8A2BE2&text=Shifa%20Pathan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4B0082,50:6A0DAD,100:8A2BE2&text=Shifa%20Pathan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=900&lines=Computer+Science+Engineer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Python+Developer;Open+Source+Contributor;Building+Impactful+Technology)](https://git.io/typing-svg)
 
-<br/>
+<br>
 
 ![](https://img.shields.io/badge/B.Tech-CSE-purple?style=for-the-badge)
 ![](https://img.shields.io/badge/MIT_ADT-University-indigo?style=for-the-badge)
 ![](https://img.shields.io/badge/Graduation-2026-violet?style=for-the-badge)
 
 ![](https://img.shields.io/badge/Location-Pune%2C_India-6A0DAD?style=for-the-badge)
-
-<a href="https://portfolio.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6A0DAD?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
 
 <a href="https://linkedin.com/in/shifa-pathan-48771831a">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -29,11 +24,8 @@
 <img src="https://img.shields.io/badge/GitHub-Profile-6A0DAD?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
+<br>
 
-![](https://komarev.com/ghpvc/?username=shifapathan1908-cloud&style=for-the-badge&color=6A0DAD)
-![](https://img.shields.io/github/followers/shifapathan1908-cloud?style=for-the-badge&color=6A0DAD)
-![](https://img.shields.io/github/stars/shifapathan1908-cloud?style=for-the-badge&color=6A0DAD)
 
 </div>
 
@@ -41,20 +33,18 @@
 
 # About Me
 
-Software Engineering student focused on building scalable products, intelligent systems, and impactful digital experiences.
+Software Engineering student focused on building scalable applications, AI-powered systems, and impactful digital experiences.
 
-I am currently pursuing a Bachelor of Technology in Computer Science & Engineering at MIT ADT University, Pune. My interests span across Artificial Intelligence, Machine Learning, Full Stack Development, Cloud Technologies, and Product Engineering.
-
-I enjoy transforming ideas into production-ready solutions using modern development practices while continuously exploring emerging AI technologies.
+Currently pursuing a Bachelor of Technology in Computer Science & Engineering at MIT ADT University, Pune. Passionate about Artificial Intelligence, Machine Learning, Full Stack Development, Product Engineering, and Cloud Technologies.
 
 ### Open To
 
 - Software Engineering Internships
-- AI / ML Engineering Roles
-- Python Development Opportunities
-- Full Stack Development Projects
-- Open Source Collaboration
-- Technical Leadership Opportunities
+- AI / ML Roles
+- Python Development
+- Full Stack Projects
+- Open Source Contributions
+- Technical Communities & Leadership
 
 ---
 
@@ -90,12 +80,12 @@ I enjoy transforming ideas into production-ready solutions using modern developm
 
 | Domain | Proficiency | Details |
 |----------|------------|----------|
-| Machine Learning | Intermediate | Model development and evaluation |
-| Computer Vision | Intermediate | OpenCV based projects |
-| Deep Learning | Intermediate | TensorFlow experimentation |
-| Generative AI | Intermediate | Prompt engineering and LLM workflows |
-| Data Processing | Intermediate | Python-based data handling |
-| AI Product Development | Intermediate | Building practical AI solutions |
+| Machine Learning | Intermediate | Model training and evaluation |
+| Deep Learning | Intermediate | TensorFlow based solutions |
+| Computer Vision | Intermediate | OpenCV applications |
+| Generative AI | Intermediate | Prompt Engineering & LLMs |
+| Data Processing | Intermediate | Python based workflows |
+| AI Product Development | Intermediate | End-to-end AI solutions |
 
 ---
 
@@ -104,60 +94,60 @@ I enjoy transforming ideas into production-ready solutions using modern developm
 <details>
 <summary><b>Deepfake Detection System</b></summary>
 
-### Project Overview
+### Description
 
-AI-powered system designed to identify manipulated media using Computer Vision and Deep Learning techniques.
+AI-powered system developed for identifying manipulated media using Computer Vision and Deep Learning.
 
 | Category | Details |
 |-----------|---------|
-| Stack | Python, TensorFlow, OpenCV |
-| Scale | Multi-image analysis |
-| Performance | Optimized detection workflow |
-| Security | Input validation mechanisms |
-| Impact | Supports media authenticity verification |
-| Repository | Add Repository Link |
+| Stack | Python, OpenCV, TensorFlow |
+| Scale | Multi-image processing |
+| Performance | Optimized inference pipeline |
+| Security | Input validation |
+| Impact | Media authenticity verification |
+| Repository | Private |
 
-Built using modern deep learning workflows and image processing techniques to improve detection accuracy and reliability.
+Focused on deep learning workflows, image processing techniques, and practical AI deployment.
 
 </details>
 
 <details>
-<summary><b>AlumniConnect - SIH Project</b></summary>
+<summary><b>AlumniConnect (SIH Project)</b></summary>
 
-### Project Overview
+### Description
 
-Full-stack platform connecting alumni and students for networking, mentorship, and collaboration.
+MERN-based platform connecting alumni and students through networking and mentorship opportunities.
 
 | Category | Details |
 |-----------|---------|
 | Stack | MERN Stack |
 | Scale | Multi-user platform |
-| Performance | Optimized API interactions |
-| Security | Authentication & authorization |
-| Impact | Strengthened alumni engagement |
-| Repository | Add Repository Link |
+| Performance | Optimized APIs |
+| Security | Authentication & Authorization |
+| Impact | Improved alumni engagement |
+| Repository | Private |
 
-Developed during Smart India Hackathon preparation with a focus on usability and scalability.
+Built during Smart India Hackathon with emphasis on scalability and usability.
 
 </details>
 
 <details>
 <summary><b>ITR Filing Management System</b></summary>
 
-### Project Overview
+### Description
 
-Web-based system for streamlining tax filing workflows and document management.
+Web application designed to simplify tax filing workflows and document management.
 
 | Category | Details |
 |-----------|---------|
 | Stack | HTML, CSS, JavaScript |
-| Scale | Individual user workflows |
-| Performance | Lightweight frontend architecture |
-| Security | Secure form validation |
-| Impact | Simplified filing processes |
-| Repository | Add Repository Link |
+| Scale | Individual users |
+| Performance | Lightweight frontend |
+| Security | Form validation |
+| Impact | Simplified filing process |
+| Repository | Private |
 
-Focused on intuitive user experience and efficient document processing.
+Focused on user experience and efficient data management.
 
 </details>
 
@@ -173,11 +163,11 @@ Leading the revival and growth of the university AI community.
 
 ### Scope of Work
 
-- Revived an inactive AI club
-- Organized AI workshops and learning sessions
-- Conducted prompt engineering events
+- Revived the AI club
+- Organized AI workshops
+- Conducted Prompt Engineering sessions
 - Increased student participation
-- Managed club strategy and growth
+- Led club operations and strategy
 
 **Skills:** `Leadership` `AI` `Community Building` `Event Management`
 
@@ -187,16 +177,16 @@ Leading the revival and growth of the university AI community.
 
 **August 2024 – 2025**
 
-Supported club branding and digital outreach initiatives.
+Managed promotional activities and digital outreach campaigns.
 
 ### Scope of Work
 
 - Managed Instagram content
-- Created promotional creatives
+- Designed promotional creatives
 - Supported LinkedIn campaigns
 - Assisted event marketing
 
-**Skills:** `Marketing` `Content Creation` `Design` `Social Media`
+**Skills:** `Marketing` `Content Creation` `Social Media`
 
 ---
 
@@ -207,9 +197,9 @@ Supported club branding and digital outreach initiatives.
 | Recognition | Details |
 |------------|----------|
 | Smart India Hackathon | Team shortlisted among Top 50 entries |
-| Club Leadership | Successfully revived Synapse AI Club |
-| Workshop Organizer | Conducted multiple AI learning events |
-| Community Building | Increased student engagement across activities |
+| Synapse AI Leadership | Successfully revived university AI club |
+| AI Workshops | Organized multiple learning sessions |
+| Community Impact | Increased student engagement |
 
 </div>
 
@@ -219,15 +209,11 @@ Supported club branding and digital outreach initiatives.
 
 ## AWS
 
-![](https://img.shields.io/badge/AWS-Future_Certifications-232F3E?style=for-the-badge&logo=amazonaws)
+![](https://img.shields.io/badge/AWS-Learning-232F3E?style=for-the-badge&logo=amazonaws)
 
 ## Oracle
 
-![](https://img.shields.io/badge/Oracle-Future_Certifications-F80000?style=for-the-badge&logo=oracle)
-
-## NPTEL
-
-![](https://img.shields.io/badge/NPTEL-Continuous_Learning-blue?style=for-the-badge)
+![](https://img.shields.io/badge/Oracle-Learning-F80000?style=for-the-badge&logo=oracle)
 
 ## Cisco
 
@@ -241,30 +227,6 @@ Supported club branding and digital outreach initiatives.
 
 ---
 
-# Coding Profiles
-
-<div align="center">
-
-<a href="#">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-</div>
-
----
-
 # GitHub Analytics
 
 <div align="center">
@@ -274,16 +236,6 @@ Supported club branding and digital outreach initiatives.
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=shifapathan1908-cloud&theme=tokyonight"/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shifapathan1908-cloud&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shifapathan1908-cloud&theme=algolia&no-frame=true&row=1&column=7"/>
 
 </div>
 
@@ -314,62 +266,21 @@ Supported club branding and digital outreach initiatives.
 ```yaml
 Learning:
   - Advanced Machine Learning
-  - System Design
+  - Generative AI
   - Cloud Computing
-  - Data Engineering
 
 Building:
-  - AI Powered Applications
-  - Full Stack Web Platforms
-  - Open Source Projects
+  - AI Applications
+  - Full Stack Platforms
 
 Exploring:
-  - Generative AI
   - LLM Applications
   - MLOps
-  - Cloud Native Systems
+  - Open Source
 
 Open_To:
   - Internships
   - Freelance Projects
   - Open Source Collaboration
   - Research Opportunities
-````
-
----
-
-# Connect
-
-<div align="center">
-
-<a href="mailto:shifa.pathan1908@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/shifa-pathan-48771831a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/shifapathan1908-cloud">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://portfolio.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6A0DAD?style=for-the-badge"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Engineering intelligent systems today to solve tomorrow's challenges."*
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=180&color=0:4B0082,50:6A0DAD,100:8A2BE2"/>
-
-```
-```
 
